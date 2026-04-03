@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: agri-ai-backend
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false   # set in Render dashboard
+    healthCheckPath: /health
+    plan: free
